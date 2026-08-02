@@ -1,0 +1,22 @@
+title: "[Idea] "
+labels: [idea]
+body:
+  - type: textarea
+    id: opportunity
+    attributes:
+      label: Opportunity
+      description: What user need, problem, or opportunity does this idea address?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: Describe the idea and the value it could provide.
+    validations:
+      required: true
+  - type: textarea
+    id: considerations
+    attributes:
+      label: Considerations
+      description: Note alternatives, tradeoffs, dependencies, or open questions.

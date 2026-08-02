@@ -1,0 +1,23 @@
+title: "[General] "
+labels: [discussion]
+body:
+  - type: markdown
+    attributes:
+      value: Use this category for project topics that do not fit a more specific category.
+  - type: textarea
+    id: topic
+    attributes:
+      label: Topic
+      description: What would you like the community to discuss?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Add relevant background, links, constraints, or examples.
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What feedback, decision, or result would be useful?
