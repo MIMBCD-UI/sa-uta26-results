@@ -1,0 +1,36 @@
+name: Repository hygiene
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: repository-hygiene-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Check whitespace and required files
+        shell: bash
+        run: |
+          git diff --check
+          required=(
+            README.md LICENSE CONTRIBUTING.md CODE_OF_CONDUCT.md
+            SECURITY.md SUPPORT.md GOVERNANCE.md
+            .gitignore .editorconfig .gitattributes
+          )
+          for file in "${required[@]}"; do
+            if [[ ! -s "$file" ]]; then
+              echo "Required file is missing or empty: $file" >&2
+              exit 1
+            fi
+          done
