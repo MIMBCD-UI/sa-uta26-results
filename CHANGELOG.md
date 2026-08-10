@@ -12,4 +12,11 @@ versioned releases are appropriate.
 
 - Initial project structure.
 
-[Unreleased]: https://github.com/opprDev/template-basic/commits/main
+### Changed
+
+- Replaced template wording with UTA26-specific repository identity and
+  documentation.
+- Added an initial analysis-status document to record the repository's current
+  role and remaining gaps.
+
+[Unreleased]: https://github.com/MIMBCD-UI/sa-uta26-results/commits/main

@@ -1,81 +1,69 @@
-# template-basic
+# SA UTA26 Results
 
-> A broad, organization-agnostic GitHub repository template for teams that need
-> consistent documentation, community health files, issue and discussion
-> intake, release metadata, and baseline automation.
+Private results repository for UTA26 evidence preparation, result
+normalization, and publication-oriented analysis work across prior UTA study
+assets.
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+## Current scope
 
-## About
+The repository is intended to hold curated and publication-facing result
+artifacts for the UTA26 workstream.
 
-This repository is the source template. Use it to create new repositories that
-start with a practical GitHub baseline instead of rebuilding common governance
-and maintenance files from scratch.
+The current UTA26 direction in this thread is a later-stage merge and
+normalization effort across earlier studies, especially UTA15 and UTA18, after
+the immediate CHI 2027 submission decision on UTA15.
 
-It is designed for maintainers working across multiple teams or organizations
-who want a reusable default for:
+Treat this repository as a controlled research-results workspace rather than as
+a generic software project or a reusable template.
 
-- repository documentation
-- contribution and support guidance
-- issue, discussion, and pull request templates
-- release note categorization
-- lightweight repository hygiene automation
+## Working model
 
-## Getting started
+Use this repository for:
 
-### Prerequisites
+- curated or normalized UTA26 result datasets;
+- derived analysis inputs and outputs that are safe to version;
+- documentation that records evidence status, analysis assumptions, and
+  publication-readiness gaps.
 
-You need GitHub access with permission to create repositories from templates
-and update repository settings such as labels, branch protection, discussions,
-and workflows.
+Do not treat this repository as the storage location for raw sensitive study
+exports or private participant-identifying records unless a later explicit
+decision authorizes that role.
 
-### Installation
+## Immediate expectation
 
-```text
-Click "Use this template" on GitHub, or clone the repository and copy the
-contents into a new repository when you need a customized starting point.
-```
+The repository is not yet the primary CHI 2027 submission surface. Its
+near-term role is to remain ready for the stronger post-submission UTA26 merge
+path if UTA15 alone proves insufficient or if a broader normalized
+contribution is prepared later.
 
-### Usage
+Repository content and GitHub metadata are both part of the governed state.
+When repository files change, related GitHub issues, milestones, labels, and
+settings should be reviewed. When GitHub metadata changes, repository
+documentation should also be checked for drift.
 
-```text
-Complete TEMPLATE_CHECKLIST.md after creating a repository from this template,
-then replace the instructional placeholders with project-specific content.
-```
+## Validation
 
-## Development
-
-Document how to configure a development environment and run the project. Keep
-commands copy-and-paste friendly.
+Use lightweight validation before proposing changes:
 
 ```text
-Review template files locally.
-Validate formatting with: git diff --check
-Push changes and verify issue forms, discussion forms, and workflows on GitHub.
+git diff --check
+bash -n scripts/*.sh
 ```
+
+GitHub-side checks should also verify labels, issues, milestones, and branch
+settings.
 
 ## Documentation
 
-Long-form template guidance lives in [`docs/`](docs/README.md), including
-repository management recommendations and milestone guidance.
-
-## Roadmap
-
-Use the issue tracker for incremental template improvements and governance
-updates. Keep milestones broad and use discussions for early coordination.
+Use [`docs/README.md`](docs/README.md) as the index for durable repository
+documentation.
 
 ## Contributing
 
-Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before
-opening an issue or pull request. Participation is governed by our
-[Code of Conduct](CODE_OF_CONDUCT.md). Project roles and decision-making are
-described in [GOVERNANCE.md](GOVERNANCE.md).
-
-## Security
-
-Do not report vulnerabilities in public issues. Follow the private reporting
-instructions in [SECURITY.md](SECURITY.md).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull
+request. Participation is governed by [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md),
+[GOVERNANCE.md](GOVERNANCE.md), and [SECURITY.md](SECURITY.md).
 
 ## Support
 
-See [SUPPORT.md](SUPPORT.md) for help and support channels.
+Support and escalation guidance is documented in [SUPPORT.md](SUPPORT.md).

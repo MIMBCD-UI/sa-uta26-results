@@ -1,20 +1,17 @@
 # Documentation
 
-Use this directory for durable project documentation that is too detailed for
-the root README.
+Use this directory for durable UTA26 results documentation that is too detailed
+for the root README.
 
-Suggested topics include:
+Current project-specific documentation:
 
-- architecture and key decisions;
-- user and operator guides;
-- development and testing guides;
-- deployment, recovery, and troubleshooting;
-- data handling and security considerations.
-
-Keep this index updated as documents are added.
-
-Template administration resources:
-
+- [Analysis status](ANALYSIS_STATUS.md)
 - [Milestone template](MILESTONE_TEMPLATE.md)
 - [Repository management](REPOSITORY_MANAGEMENT.md)
-- [Template setup checklist](../TEMPLATE_CHECKLIST.md)
+
+Future additions should document:
+
+- normalized dataset boundaries and provenance;
+- publication-readiness gaps;
+- analysis workflow decisions;
+- evidence limitations and validation notes.
